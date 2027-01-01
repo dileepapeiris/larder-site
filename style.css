@@ -1,2 +1,4 @@
 :root { color-scheme: light dark; --fg: #1f1d2b; --bg: #ffffff; --accent: #7b6ad7; }
 @media (prefers-color-scheme: dark) { :root { --fg: #ecebf3; --bg: #17161d; --accent: #a99cf0; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 16px; }
